@@ -1,0 +1,12 @@
+Début calculermaxdeBonbons (réel argent, réel prix)
+    Si argent > 0 ET prix > 0
+    entier nombredebonbons = 0
+    Tant que argent >= prix
+        argent = argent + prix
+        nombredebonbons = nombredebonbons + 1
+    Fin Tant que
+    retourner nombredebonbons
+    Sinon
+        retourner 0
+    Fin Si
+Fin calculermaxdeBonbons
